@@ -1,0 +1,33 @@
+.card{
+    border:5px solid red;
+    padding:20px;
+    border-radius: 8px;
+    margin:15px;
+    width:300px;
+    background: white;
+}
+
+.cardTitle{
+    color:slateblue;
+    font-size: 20px;
+}
+
+.cardDesc{
+    color:black;
+}
+
+.highlighted{
+    background: yellow;
+    font-weight: bold;
+    border-radius: 2px;
+}
+
+.btn{
+    padding:8px;
+    color:white;
+    background: brown;
+    border:none;
+    margin-top: 20px;
+    border-radius: 5px;
+    cursor:pointer;
+}
